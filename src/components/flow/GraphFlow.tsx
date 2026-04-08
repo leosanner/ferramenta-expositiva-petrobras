@@ -14,7 +14,7 @@ import {
 import "@xyflow/react/dist/style.css";
 
 import rawData from "../../../data/reactflow_data.json";
-import { layoutElements } from "./dagreLayout";
+import { layoutByType, NODE_PIXEL_WIDTH } from "./dagreLayout";
 
 type RawNode = (typeof rawData.nodes)[number];
 type RawEdge = (typeof rawData.edges)[number];
@@ -54,7 +54,7 @@ function styleNode(node: RawNode): Node {
       padding: "8px 12px",
       fontSize: 11,
       fontWeight: 600,
-      width: 180,
+      width: NODE_PIXEL_WIDTH,
       textAlign: "center",
     },
   } as Node;
@@ -65,7 +65,8 @@ function styleEdge(edge: RawEdge, nodeTypeById: Map<string, string>): Edge {
   const stroke = EDGE_COLOR[sourceType] ?? "#0a2a1f";
   return {
     ...edge,
-    style: { stroke, strokeWidth: 1.5 },
+    type: "smoothstep",
+    style: { stroke, strokeWidth: 1.25, strokeOpacity: 0.55 },
   } as Edge;
 }
 
@@ -81,7 +82,7 @@ const { initialNodes, initialEdges } = (() => {
   const styledEdges = rawData.edges
     .filter((e) => (seen.has(e.id) ? false : seen.add(e.id)))
     .map((e) => styleEdge(e, nodeTypeById));
-  const laid = layoutElements(styledNodes, styledEdges, "LR");
+  const laid = layoutByType(styledNodes, styledEdges);
   return { initialNodes: laid.nodes, initialEdges: laid.edges };
 })();
 
@@ -110,9 +111,13 @@ export default function GraphFlow() {
       onNodesChange={onNodesChange}
       onEdgesChange={onEdgesChange}
       fitView
+      fitViewOptions={{ padding: 0.15 }}
       proOptions={{ hideAttribution: true }}
-      minZoom={0.1}
-      maxZoom={2}
+      minZoom={0.15}
+      maxZoom={2.5}
+      nodesDraggable
+      panOnScroll
+      defaultEdgeOptions={{ type: "smoothstep" }}
     >
       <Background color="#0a2a1f" gap={24} size={1} />
       <Controls showInteractive={false} />

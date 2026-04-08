@@ -156,7 +156,7 @@ export default function Home() {
             {`${tecnologias.length} + ${artigos.length} + ${areas.length} nós`}
           </div>
         </header>
-        <div className="h-[560px] w-full">
+        <div className="h-[720px] w-full">
           <GraphFlow />
         </div>
       </section>
