@@ -1,0 +1,2057 @@
+{
+  "tecnologias": [
+    {
+      "id": 1,
+      "nome": "AAE",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 29,
+          "titulo": "Ferramentas Tecnológicas para Desenvolvimento Sustentável",
+          "referencia": "Omwoma et al., 2017",
+          "aplicacao": "Aceleração de agendas de desenvolvimento sustentável",
+          "contexto": "Minimização de impactos negativos em projetos",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "nome": "AHP",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 25,
+          "titulo": "Sistema de Suporte à Decisão Espacial (SDSS) com IA",
+          "referencia": "Irfan et al., 2017",
+          "aplicacao": "Tomada de decisões em problemas espaciais complexos",
+          "contexto": "Seleção de locais, avaliação de impacto e descoberta de conhecimento",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Gestão de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "nome": "AIA",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 29,
+          "titulo": "Ferramentas Tecnológicas para Desenvolvimento Sustentável",
+          "referencia": "Omwoma et al., 2017",
+          "aplicacao": "Aceleração de agendas de desenvolvimento sustentável",
+          "contexto": "Minimização de impactos negativos em projetos",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "nome": "ANN",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 16,
+          "titulo": "IA e Machine Learning para Poluição do Solo",
+          "referencia": "Anifowose et al., 2024",
+          "aplicacao": "Previsão de impacto de poluição do solo",
+          "contexto": "Gestão ambiental em regiões com escassez de dados (Nigéria)",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "nome": "Abordagem multicriterio",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 26,
+          "titulo": "Environmental Sensitivity Mapping (ESM) web tool",
+          "referencia": "González et al., 2018",
+          "aplicacao": "Avaliação Ambiental Estratégica (AAE)",
+          "contexto": "Identificação e caracterização de impactos potenciais",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Gestão de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "nome": "Análise de Relação Cinzenta",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 21,
+          "titulo": "Otimização por Enxame de Partículas Multiobjativo (PSO)",
+          "referencia": "Wu et al., 2019",
+          "aplicacao": "Otimização de esquemas alternativos em planejamento hidrelétrico",
+          "contexto": "Redução de impactos socioeconômicos e aumento de geração de energia",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "nome": "Aprimoramento RSEI",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 20,
+          "titulo": "Índice Ecológico de Sensoriamento Remoto Otimizado (RO-RSEI)",
+          "referencia": "Jiang et al., 2021",
+          "aplicacao": "Monitoramento e avaliação da qualidade do ambiente ecológico",
+          "contexto": "Reflexão de mudanças ecológicas reais com fundamentação científica",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "nome": "Bancos de Dados Centralizados",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 32,
+          "titulo": "Inteligência Artificial para Simplificação de AIA",
+          "referencia": "Bond et al., 2024",
+          "aplicacao": "Simplificação de processos de AIA",
+          "contexto": "Tomada de decisão mais rápida e informada com validação centralizada",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Gestão de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "nome": "Big Data Analytics",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 14,
+          "titulo": "Ciência de Dados, Big Data e Machine Learning",
+          "referencia": "Kim et al., 2024",
+          "aplicacao": "Otimização de processos de AIA e governança ambiental",
+          "contexto": "Sistema Digital Environmental Impact Assessment (DEIA) na Coreia",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Gestão de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "nome": "Ciência Social Computacional",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 5,
+          "titulo": "Análise de Dados de Mídias Sociais (Instagram)",
+          "referencia": "Sherren et al., 2024",
+          "aplicacao": "Análise de percepções e valores públicos sobre projetos",
+          "contexto": "Participação pública em projetos de desenvolvimento (Canadá)",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Participação Pública",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "nome": "Classificação Linear",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 8,
+          "titulo": "Aprendizado de Máquina Supervisionado",
+          "referencia": "Oh et al., 2023",
+          "aplicacao": "Detecção de contaminação de água subterrânea por lixiviados",
+          "contexto": "Diagnóstico de contaminação em poços de monitoramento (Coreia do Sul)",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "nome": "DL combinados",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 13,
+          "titulo": "Aprendizado de Máquina e Deep Learning (Poluição do Ar)",
+          "referencia": "Rahaman et al., 2025",
+          "aplicacao": "Rastreamento de degradação de vegetação e poluição do ar",
+          "contexto": "Gestão ambiental urbana com dados de sensoriamento remoto",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "nome": "Deep Neural Networks",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 4,
+          "titulo": "PLN com Redes Neurais Profundas (DNNs)",
+          "referencia": "Tsirmpas et al., 2024",
+          "aplicacao": "Análise automatizada de relatórios de impacto ambiental",
+          "contexto": "Automação de análise de RIAs, estudos técnicos e pareceres",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Interpretação de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "nome": "Drone",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 31,
+          "titulo": "Sensoriamento Remoto Aéreo com Drone, Hiperspectral e LiDAR + IA",
+          "referencia": "Lassalle et al., 2023",
+          "aplicacao": "Avaliação detalhada de impactos em ecossistemas",
+          "contexto": "Monitoramento de larga escala com sensoriamento remoto avançado",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Coleta de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "nome": "ESRI StoryMaps",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 28,
+          "titulo": "Relatórios Digitais Interativos para AIA",
+          "referencia": "Northmore et al., 2022",
+          "aplicacao": "Comunicação de resultados de AIA ao público não técnico",
+          "contexto": "Promoção de participação pública e transparência",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Participação Pública",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "nome": "EVI",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 2,
+          "titulo": "Earthwork Volume Index (EVI) e Random Forest",
+          "referencia": "Heo et al., 2025",
+          "aplicacao": "Quantificação de alterações no terreno e suscetibilidade a deslizamentos",
+          "contexto": "Planejamento urbano e gestão de riscos de desastres em Busan, Coreia do Sul",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "nome": "Folium",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 22,
+          "titulo": "Pós-processamento de Dados GIS com Python e QGIS",
+          "referencia": "Placidi et al., 2024",
+          "aplicacao": "Análise territorial e avaliação de alternativas de projeto",
+          "contexto": "Suporte à tomada de decisão com múltiplas variáveis ambientais",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Gestão de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "nome": "GIS",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 3,
+          "titulo": "Ensemble Machine Learning (RF-ANN) e GIS",
+          "referencia": "Ahmed et al., 2021",
+          "aplicacao": "Previsão e mapeamento de ruído de tráfego veicular",
+          "contexto": "Avaliação de impacto acústico em infraestrutura urbana (Malásia)",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "nome": "GRNN",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 25,
+          "titulo": "Sistema de Suporte à Decisão Espacial (SDSS) com IA",
+          "referencia": "Irfan et al., 2017",
+          "aplicacao": "Tomada de decisões em problemas espaciais complexos",
+          "contexto": "Seleção de locais, avaliação de impacto e descoberta de conhecimento",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Gestão de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "nome": "GeoJSON",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 22,
+          "titulo": "Pós-processamento de Dados GIS com Python e QGIS",
+          "referencia": "Placidi et al., 2024",
+          "aplicacao": "Análise territorial e avaliação de alternativas de projeto",
+          "contexto": "Suporte à tomada de decisão com múltiplas variáveis ambientais",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Gestão de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "nome": "Geoprocessamento online",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 26,
+          "titulo": "Environmental Sensitivity Mapping (ESM) web tool",
+          "referencia": "González et al., 2018",
+          "aplicacao": "Avaliação Ambiental Estratégica (AAE)",
+          "contexto": "Identificação e caracterização de impactos potenciais",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Gestão de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "nome": "IA",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 24,
+          "titulo": "Digital Twin",
+          "referencia": "Durden, 2025",
+          "aplicacao": "Síntese de dados de monitoramento ambiental e cenários futuros",
+          "contexto": "Comunicação de descobertas aos tomadores de decisão",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        },
+        {
+          "id": 25,
+          "titulo": "Sistema de Suporte à Decisão Espacial (SDSS) com IA",
+          "referencia": "Irfan et al., 2017",
+          "aplicacao": "Tomada de decisões em problemas espaciais complexos",
+          "contexto": "Seleção de locais, avaliação de impacto e descoberta de conhecimento",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Gestão de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        },
+        {
+          "id": 32,
+          "titulo": "Inteligência Artificial para Simplificação de AIA",
+          "referencia": "Bond et al., 2024",
+          "aplicacao": "Simplificação de processos de AIA",
+          "contexto": "Tomada de decisão mais rápida e informada com validação centralizada",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Gestão de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "nome": "IA/ML",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 5,
+          "titulo": "Análise de Dados de Mídias Sociais (Instagram)",
+          "referencia": "Sherren et al., 2024",
+          "aplicacao": "Análise de percepções e valores públicos sobre projetos",
+          "contexto": "Participação pública em projetos de desenvolvimento (Canadá)",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Participação Pública",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "nome": "LSTM",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 1,
+          "titulo": "Multi-modal Stacked VAR-LSTM",
+          "referencia": "Ayasrah et al., 2024",
+          "aplicacao": "Previsão de pegada de carbono em projetos urbanos",
+          "contexto": "Planejamento urbano de baixo carbono em Da Nang, Vietnã",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "nome": "LiDAR",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 31,
+          "titulo": "Sensoriamento Remoto Aéreo com Drone, Hiperspectral e LiDAR + IA",
+          "referencia": "Lassalle et al., 2023",
+          "aplicacao": "Avaliação detalhada de impactos em ecossistemas",
+          "contexto": "Monitoramento de larga escala com sensoriamento remoto avançado",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Coleta de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "nome": "Linknet",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 9,
+          "titulo": "Machine Learning e Deep Learning",
+          "referencia": "Rahaman et al., 2025",
+          "aplicacao": "Análise de poluição do ar e cobertura vegetal",
+          "contexto": "Planejamento urbano e gestão da poluição (Dhaka, Bangladesh)",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "nome": "Long Short-Term Memory",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 10,
+          "titulo": "YOLO e LSTM",
+          "referencia": "Wang et al., 2024",
+          "aplicacao": "Detecção de navios e previsão de emissões de carbono",
+          "contexto": "Monitoramento ambiental marinho e neutralidade de carbono",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "nome": "Lógica Fuzzy",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 15,
+          "titulo": "Q-learning com Lógica Fuzzy e MOPSO",
+          "referencia": "Dinçer et al., 2025",
+          "aplicacao": "Tomada de decisão em projetos de energia renovável",
+          "contexto": "Priorização de impactos ambientais em investimentos sustentáveis",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "nome": "MAnet",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 9,
+          "titulo": "Machine Learning e Deep Learning",
+          "referencia": "Rahaman et al., 2025",
+          "aplicacao": "Análise de poluição do ar e cobertura vegetal",
+          "contexto": "Planejamento urbano e gestão da poluição (Dhaka, Bangladesh)",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "nome": "MCDA",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 25,
+          "titulo": "Sistema de Suporte à Decisão Espacial (SDSS) com IA",
+          "referencia": "Irfan et al., 2017",
+          "aplicacao": "Tomada de decisões em problemas espaciais complexos",
+          "contexto": "Seleção de locais, avaliação de impacto e descoberta de conhecimento",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Gestão de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "nome": "ML",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 13,
+          "titulo": "Aprendizado de Máquina e Deep Learning (Poluição do Ar)",
+          "referencia": "Rahaman et al., 2025",
+          "aplicacao": "Rastreamento de degradação de vegetação e poluição do ar",
+          "contexto": "Gestão ambiental urbana com dados de sensoriamento remoto",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "nome": "Machine Learning",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 8,
+          "titulo": "Aprendizado de Máquina Supervisionado",
+          "referencia": "Oh et al., 2023",
+          "aplicacao": "Detecção de contaminação de água subterrânea por lixiviados",
+          "contexto": "Diagnóstico de contaminação em poços de monitoramento (Coreia do Sul)",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "titulo": "Ciência de Dados, Big Data e Machine Learning",
+          "referencia": "Kim et al., 2024",
+          "aplicacao": "Otimização de processos de AIA e governança ambiental",
+          "contexto": "Sistema Digital Environmental Impact Assessment (DEIA) na Coreia",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Gestão de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "nome": "Mapas de Saliência",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 11,
+          "titulo": "Modelo Transformer e Mapas de Saliência",
+          "referencia": "Xu et al., 2024",
+          "aplicacao": "Avaliações ambientais com explicabilidade",
+          "contexto": "Identificação de indicadores ambientais mais influentes",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Interpretação de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "nome": "Metabarcoding de DNA",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 19,
+          "titulo": "Sensoriamento Remoto, Espectroscopia e Metabarcoding de DNA",
+          "referencia": "Ritter et al., 2017",
+          "aplicacao": "Identificação de ameaças ambientais e monitoramento de biodiversidade",
+          "contexto": "Análise de diversidade de espécies sem necessidade de espécimes",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Coleta de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "nome": "Modelagem",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 17,
+          "titulo": "Avaliação de Impacto Ambiental Baseada em Sistemas (SBEIA)",
+          "referencia": "Wilson et al., 2017",
+          "aplicacao": "Avaliação completa do ciclo de vida dos impactos",
+          "contexto": "Método que produz valores quantificáveis e reproduzíveis de impacto e risco",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Coleta de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "nome": "Modelos Probabilísticos Bayesianos",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 12,
+          "titulo": "Redes Bayesianas",
+          "referencia": "Moe et al., 2020",
+          "aplicacao": "Análise de risco e incerteza em AIA",
+          "contexto": "Modelagem de cenários complexos e relações de causa-efeito",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "nome": "Monitoramento in situ",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 17,
+          "titulo": "Avaliação de Impacto Ambiental Baseada em Sistemas (SBEIA)",
+          "referencia": "Wilson et al., 2017",
+          "aplicacao": "Avaliação completa do ciclo de vida dos impactos",
+          "contexto": "Método que produz valores quantificáveis e reproduzíveis de impacto e risco",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Coleta de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "nome": "NIRS",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 19,
+          "titulo": "Sensoriamento Remoto, Espectroscopia e Metabarcoding de DNA",
+          "referencia": "Ritter et al., 2017",
+          "aplicacao": "Identificação de ameaças ambientais e monitoramento de biodiversidade",
+          "contexto": "Análise de diversidade de espécies sem necessidade de espécimes",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Coleta de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "nome": "Otimização por Enxame de Partículas",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 15,
+          "titulo": "Q-learning com Lógica Fuzzy e MOPSO",
+          "referencia": "Dinçer et al., 2025",
+          "aplicacao": "Tomada de decisão em projetos de energia renovável",
+          "contexto": "Priorização de impactos ambientais em investimentos sustentáveis",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "nome": "PLN",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 6,
+          "titulo": "PLN e Redes Neurais Artificiais (RNA)",
+          "referencia": "Scott et al., 2020",
+          "aplicacao": "Análise de documentos de AIA e classificação de impactos",
+          "contexto": "Análise de EISs federais de 2013-2019 (Estados Unidos)",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Interpretação de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "nome": "PSO",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 21,
+          "titulo": "Otimização por Enxame de Partículas Multiobjativo (PSO)",
+          "referencia": "Wu et al., 2019",
+          "aplicacao": "Otimização de esquemas alternativos em planejamento hidrelétrico",
+          "contexto": "Redução de impactos socioeconômicos e aumento de geração de energia",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "nome": "Processamento de Linguagem Natural",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 4,
+          "titulo": "PLN com Redes Neurais Profundas (DNNs)",
+          "referencia": "Tsirmpas et al., 2024",
+          "aplicacao": "Análise automatizada de relatórios de impacto ambiental",
+          "contexto": "Automação de análise de RIAs, estudos técnicos e pareceres",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Interpretação de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "nome": "Processo Democrático Digital",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 30,
+          "titulo": "Participação Pública no Licenciamento Ambiental",
+          "referencia": "Jiang et al., 2015",
+          "aplicacao": "Garantia de legitimidade e transparência em AIA",
+          "contexto": "Identificação e resolução de conflitos ambientais",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Participação Pública",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "nome": "Python",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 22,
+          "titulo": "Pós-processamento de Dados GIS com Python e QGIS",
+          "referencia": "Placidi et al., 2024",
+          "aplicacao": "Análise territorial e avaliação de alternativas de projeto",
+          "contexto": "Suporte à tomada de decisão com múltiplas variáveis ambientais",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Gestão de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "nome": "Q-learning",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 15,
+          "titulo": "Q-learning com Lógica Fuzzy e MOPSO",
+          "referencia": "Dinçer et al., 2025",
+          "aplicacao": "Tomada de decisão em projetos de energia renovável",
+          "contexto": "Priorização de impactos ambientais em investimentos sustentáveis",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "nome": "QGIS",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 22,
+          "titulo": "Pós-processamento de Dados GIS com Python e QGIS",
+          "referencia": "Placidi et al., 2024",
+          "aplicacao": "Análise territorial e avaliação de alternativas de projeto",
+          "contexto": "Suporte à tomada de decisão com múltiplas variáveis ambientais",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Gestão de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "nome": "Química Sustentável",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 29,
+          "titulo": "Ferramentas Tecnológicas para Desenvolvimento Sustentável",
+          "referencia": "Omwoma et al., 2017",
+          "aplicacao": "Aceleração de agendas de desenvolvimento sustentável",
+          "contexto": "Minimização de impactos negativos em projetos",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "nome": "RF",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 9,
+          "titulo": "Machine Learning e Deep Learning",
+          "referencia": "Rahaman et al., 2025",
+          "aplicacao": "Análise de poluição do ar e cobertura vegetal",
+          "contexto": "Planejamento urbano e gestão da poluição (Dhaka, Bangladesh)",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "nome": "RIAM",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 25,
+          "titulo": "Sistema de Suporte à Decisão Espacial (SDSS) com IA",
+          "referencia": "Irfan et al., 2017",
+          "aplicacao": "Tomada de decisões em problemas espaciais complexos",
+          "contexto": "Seleção de locais, avaliação de impacto e descoberta de conhecimento",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Gestão de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        },
+        {
+          "id": 29,
+          "titulo": "Ferramentas Tecnológicas para Desenvolvimento Sustentável",
+          "referencia": "Omwoma et al., 2017",
+          "aplicacao": "Aceleração de agendas de desenvolvimento sustentável",
+          "contexto": "Minimização de impactos negativos em projetos",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "nome": "RT",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 16,
+          "titulo": "IA e Machine Learning para Poluição do Solo",
+          "referencia": "Anifowose et al., 2024",
+          "aplicacao": "Previsão de impacto de poluição do solo",
+          "contexto": "Gestão ambiental em regiões com escassez de dados (Nigéria)",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "nome": "Random Forest",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 2,
+          "titulo": "Earthwork Volume Index (EVI) e Random Forest",
+          "referencia": "Heo et al., 2025",
+          "aplicacao": "Quantificação de alterações no terreno e suscetibilidade a deslizamentos",
+          "contexto": "Planejamento urbano e gestão de riscos de desastres em Busan, Coreia do Sul",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "titulo": "Ensemble Machine Learning (RF-ANN) e GIS",
+          "referencia": "Ahmed et al., 2021",
+          "aplicacao": "Previsão e mapeamento de ruído de tráfego veicular",
+          "contexto": "Avaliação de impacto acústico em infraestrutura urbana (Malásia)",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "titulo": "IA e Machine Learning para Poluição do Solo",
+          "referencia": "Anifowose et al., 2024",
+          "aplicacao": "Previsão de impacto de poluição do solo",
+          "contexto": "Gestão ambiental em regiões com escassez de dados (Nigéria)",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "nome": "Redes Neurais",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 6,
+          "titulo": "PLN e Redes Neurais Artificiais (RNA)",
+          "referencia": "Scott et al., 2020",
+          "aplicacao": "Análise de documentos de AIA e classificação de impactos",
+          "contexto": "Análise de EISs federais de 2013-2019 (Estados Unidos)",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Interpretação de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        },
+        {
+          "id": 31,
+          "titulo": "Sensoriamento Remoto Aéreo com Drone, Hiperspectral e LiDAR + IA",
+          "referencia": "Lassalle et al., 2023",
+          "aplicacao": "Avaliação detalhada de impactos em ecossistemas",
+          "contexto": "Monitoramento de larga escala com sensoriamento remoto avançado",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Coleta de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "nome": "Redes Neurais Artificiais",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 3,
+          "titulo": "Ensemble Machine Learning (RF-ANN) e GIS",
+          "referencia": "Ahmed et al., 2021",
+          "aplicacao": "Previsão e mapeamento de ruído de tráfego veicular",
+          "contexto": "Avaliação de impacto acústico em infraestrutura urbana (Malásia)",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "nome": "Redes Neurais Convolucionais",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 7,
+          "titulo": "AuxTransUNet - Framework Híbrido CNN + Transformers",
+          "referencia": "Hong et al., 2025",
+          "aplicacao": "Segmentação de áreas de mineração a céu aberto",
+          "contexto": "Monitoramento ambiental em larga escala (Planalto Qinghai-Tibete)",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Coleta de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "nome": "Representação Digital",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 24,
+          "titulo": "Digital Twin",
+          "referencia": "Durden, 2025",
+          "aplicacao": "Síntese de dados de monitoramento ambiental e cenários futuros",
+          "contexto": "Comunicação de descobertas aos tomadores de decisão",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "nome": "SIG",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 21,
+          "titulo": "Otimização por Enxame de Partículas Multiobjativo (PSO)",
+          "referencia": "Wu et al., 2019",
+          "aplicacao": "Otimização de esquemas alternativos em planejamento hidrelétrico",
+          "contexto": "Redução de impactos socioeconômicos e aumento de geração de energia",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        },
+        {
+          "id": 26,
+          "titulo": "Environmental Sensitivity Mapping (ESM) web tool",
+          "referencia": "González et al., 2018",
+          "aplicacao": "Avaliação Ambiental Estratégica (AAE)",
+          "contexto": "Identificação e caracterização de impactos potenciais",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Gestão de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        },
+        {
+          "id": 27,
+          "titulo": "AIRO Webtool - ESM Widget",
+          "referencia": "González Del Campo et al., 2017",
+          "aplicacao": "Definição espacial de características e terras sensíveis",
+          "contexto": "Base para discussões de planejamento setorial em AAE",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Gestão de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "nome": "SOM",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 25,
+          "titulo": "Sistema de Suporte à Decisão Espacial (SDSS) com IA",
+          "referencia": "Irfan et al., 2017",
+          "aplicacao": "Tomada de decisões em problemas espaciais complexos",
+          "contexto": "Seleção de locais, avaliação de impacto e descoberta de conhecimento",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Gestão de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "nome": "SRS",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 19,
+          "titulo": "Sensoriamento Remoto, Espectroscopia e Metabarcoding de DNA",
+          "referencia": "Ritter et al., 2017",
+          "aplicacao": "Identificação de ameaças ambientais e monitoramento de biodiversidade",
+          "contexto": "Análise de diversidade de espécies sem necessidade de espécimes",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Coleta de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "nome": "SVM",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 9,
+          "titulo": "Machine Learning e Deep Learning",
+          "referencia": "Rahaman et al., 2025",
+          "aplicacao": "Análise de poluição do ar e cobertura vegetal",
+          "contexto": "Planejamento urbano e gestão da poluição (Dhaka, Bangladesh)",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "nome": "SVR",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 16,
+          "titulo": "IA e Machine Learning para Poluição do Solo",
+          "referencia": "Anifowose et al., 2024",
+          "aplicacao": "Previsão de impacto de poluição do solo",
+          "contexto": "Gestão ambiental em regiões com escassez de dados (Nigéria)",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "nome": "Sensores Hiperespectrais",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 31,
+          "titulo": "Sensoriamento Remoto Aéreo com Drone, Hiperspectral e LiDAR + IA",
+          "referencia": "Lassalle et al., 2023",
+          "aplicacao": "Avaliação detalhada de impactos em ecossistemas",
+          "contexto": "Monitoramento de larga escala com sensoriamento remoto avançado",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Coleta de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "nome": "Sensoriamento Remoto",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 17,
+          "titulo": "Avaliação de Impacto Ambiental Baseada em Sistemas (SBEIA)",
+          "referencia": "Wilson et al., 2017",
+          "aplicacao": "Avaliação completa do ciclo de vida dos impactos",
+          "contexto": "Método que produz valores quantificáveis e reproduzíveis de impacto e risco",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Coleta de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "nome": "Simulação",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 24,
+          "titulo": "Digital Twin",
+          "referencia": "Durden, 2025",
+          "aplicacao": "Síntese de dados de monitoramento ambiental e cenários futuros",
+          "contexto": "Comunicação de descobertas aos tomadores de decisão",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "nome": "Sistema de Informação Geográfica baseado em web",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 18,
+          "titulo": "WebGIS e BES Screening Tool (BESST)",
+          "referencia": "Pelucchi et al., 2020",
+          "aplicacao": "Identificação rápida de áreas sensíveis e valores de biodiversidade",
+          "contexto": "Suporte à aplicação da Hierarquia de Mitigação",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Gestão de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "nome": "Sistema de Suporte à Decisão Multi-atributo",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 23,
+          "titulo": "MADM-Q (Multi-Attribute Decision Making - Quantitative)",
+          "referencia": "Li et al., 2023",
+          "aplicacao": "Avaliação quantitativa de impactos em descomissionamento offshore",
+          "contexto": "Módulos ECES, HADES, CIES para análise integrada",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "nome": "Soluções web personalizadas",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 28,
+          "titulo": "Relatórios Digitais Interativos para AIA",
+          "referencia": "Northmore et al., 2022",
+          "aplicacao": "Comunicação de resultados de AIA ao público não técnico",
+          "contexto": "Promoção de participação pública e transparência",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Participação Pública",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "nome": "Teoria de Escala da Ecologia da Paisagem",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 20,
+          "titulo": "Índice Ecológico de Sensoriamento Remoto Otimizado (RO-RSEI)",
+          "referencia": "Jiang et al., 2021",
+          "aplicacao": "Monitoramento e avaliação da qualidade do ambiente ecológico",
+          "contexto": "Reflexão de mudanças ecológicas reais com fundamentação científica",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "nome": "Transformer",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 11,
+          "titulo": "Modelo Transformer e Mapas de Saliência",
+          "referencia": "Xu et al., 2024",
+          "aplicacao": "Avaliações ambientais com explicabilidade",
+          "contexto": "Identificação de indicadores ambientais mais influentes",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Interpretação de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "nome": "Transformers",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 7,
+          "titulo": "AuxTransUNet - Framework Híbrido CNN + Transformers",
+          "referencia": "Hong et al., 2025",
+          "aplicacao": "Segmentação de áreas de mineração a céu aberto",
+          "contexto": "Monitoramento ambiental em larga escala (Planalto Qinghai-Tibete)",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Coleta de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "nome": "Unet",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 9,
+          "titulo": "Machine Learning e Deep Learning",
+          "referencia": "Rahaman et al., 2025",
+          "aplicacao": "Análise de poluição do ar e cobertura vegetal",
+          "contexto": "Planejamento urbano e gestão da poluição (Dhaka, Bangladesh)",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "nome": "Unet++",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 9,
+          "titulo": "Machine Learning e Deep Learning",
+          "referencia": "Rahaman et al., 2025",
+          "aplicacao": "Análise de poluição do ar e cobertura vegetal",
+          "contexto": "Planejamento urbano e gestão da poluição (Dhaka, Bangladesh)",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "nome": "Vector Autoregression",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 1,
+          "titulo": "Multi-modal Stacked VAR-LSTM",
+          "referencia": "Ayasrah et al., 2024",
+          "aplicacao": "Previsão de pegada de carbono em projetos urbanos",
+          "contexto": "Planejamento urbano de baixo carbono em Da Nang, Vietnã",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "nome": "Widget de geoprocessamento online",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 27,
+          "titulo": "AIRO Webtool - ESM Widget",
+          "referencia": "González Del Campo et al., 2017",
+          "aplicacao": "Definição espacial de características e terras sensíveis",
+          "contexto": "Base para discussões de planejamento setorial em AAE",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Gestão de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "nome": "Word Embeddings",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 6,
+          "titulo": "PLN e Redes Neurais Artificiais (RNA)",
+          "referencia": "Scott et al., 2020",
+          "aplicacao": "Análise de documentos de AIA e classificação de impactos",
+          "contexto": "Análise de EISs federais de 2013-2019 (Estados Unidos)",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Interpretação de Dados",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "nome": "XGB",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 9,
+          "titulo": "Machine Learning e Deep Learning",
+          "referencia": "Rahaman et al., 2025",
+          "aplicacao": "Análise de poluição do ar e cobertura vegetal",
+          "contexto": "Planejamento urbano e gestão da poluição (Dhaka, Bangladesh)",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "nome": "You Only Look Once",
+      "descricao": "",
+      "explicacao_web": "",
+      "artigos": [
+        {
+          "id": 10,
+          "titulo": "YOLO e LSTM",
+          "referencia": "Wang et al., 2024",
+          "aplicacao": "Detecção de navios e previsão de emissões de carbono",
+          "contexto": "Monitoramento ambiental marinho e neutralidade de carbono",
+          "descricao": "",
+          "explicacao_web": "",
+          "areas": [
+            {
+              "id": 1,
+              "nome": "Análise Preditiva",
+              "descricao": "",
+              "explicacao_web": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
