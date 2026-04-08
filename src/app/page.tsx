@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getAreas, getArtigos, getTecnologias } from "@/lib/data";
+import GraphFlow from "@/components/flow/GraphFlow";
 
 export default function Home() {
   const tecnologias = getTecnologias();
@@ -138,6 +139,26 @@ export default function Home() {
           </div>
         </div>
 
+      </section>
+
+      {/* GRAPH */}
+      <section className="overflow-hidden rounded-sm border-2 border-[#0a2a1f] bg-[#f4f1e8] shadow-[6px_6px_0_0_#0a2a1f]">
+        <header className="flex items-end justify-between border-b-2 border-[#0a2a1f] px-8 py-5">
+          <div>
+            <div className="font-mono text-[11px] uppercase tracking-[0.25em] text-[#008545]">
+              § Grafo
+            </div>
+            <h2 className="font-display text-3xl font-light italic">
+              Rede de tecnologias, artigos e áreas
+            </h2>
+          </div>
+          <div className="hidden font-mono text-[11px] uppercase tracking-widest text-[#0a2a1f]/60 sm:block">
+            {`${tecnologias.length} + ${artigos.length} + ${areas.length} nós`}
+          </div>
+        </header>
+        <div className="h-[560px] w-full">
+          <GraphFlow />
+        </div>
       </section>
 
       {/* SECTION LABEL */}

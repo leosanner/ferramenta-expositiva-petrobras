@@ -1,0 +1,6195 @@
+{
+  "nodes": [
+    {
+      "id": "tech_1",
+      "data": {
+        "label": "AAE",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_2",
+      "data": {
+        "label": "AHP",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_3",
+      "data": {
+        "label": "AIA",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_4",
+      "data": {
+        "label": "ANN",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_5",
+      "data": {
+        "label": "Abordagem multicriterio",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_6",
+      "data": {
+        "label": "Análise de Relação Cinzenta",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_7",
+      "data": {
+        "label": "Aprimoramento RSEI",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_8",
+      "data": {
+        "label": "Bancos de Dados Centralizados",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_9",
+      "data": {
+        "label": "Big Data Analytics",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_10",
+      "data": {
+        "label": "Ciência Social Computacional",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_11",
+      "data": {
+        "label": "Classificação Linear",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_12",
+      "data": {
+        "label": "DL combinados",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_13",
+      "data": {
+        "label": "Deep Neural Networks",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_14",
+      "data": {
+        "label": "Drone",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_15",
+      "data": {
+        "label": "ESRI StoryMaps",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_16",
+      "data": {
+        "label": "EVI",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_17",
+      "data": {
+        "label": "Folium",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_18",
+      "data": {
+        "label": "GIS",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_19",
+      "data": {
+        "label": "GRNN",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_20",
+      "data": {
+        "label": "GeoJSON",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_21",
+      "data": {
+        "label": "Geoprocessamento online",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_22",
+      "data": {
+        "label": "IA",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 3
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_23",
+      "data": {
+        "label": "IA/ML",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_24",
+      "data": {
+        "label": "LSTM",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_25",
+      "data": {
+        "label": "LiDAR",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_26",
+      "data": {
+        "label": "Linknet",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_27",
+      "data": {
+        "label": "Long Short-Term Memory",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_28",
+      "data": {
+        "label": "Lógica Fuzzy",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_29",
+      "data": {
+        "label": "MAnet",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_30",
+      "data": {
+        "label": "MCDA",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_31",
+      "data": {
+        "label": "ML",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_32",
+      "data": {
+        "label": "Machine Learning",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 2
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_33",
+      "data": {
+        "label": "Mapas de Saliência",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_34",
+      "data": {
+        "label": "Metabarcoding de DNA",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_35",
+      "data": {
+        "label": "Modelagem",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_36",
+      "data": {
+        "label": "Modelos Probabilísticos Bayesianos",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_37",
+      "data": {
+        "label": "Monitoramento in situ",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_38",
+      "data": {
+        "label": "NIRS",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_39",
+      "data": {
+        "label": "Otimização por Enxame de Partículas",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_40",
+      "data": {
+        "label": "PLN",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_41",
+      "data": {
+        "label": "PSO",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_42",
+      "data": {
+        "label": "Processamento de Linguagem Natural",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_43",
+      "data": {
+        "label": "Processo Democrático Digital",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_44",
+      "data": {
+        "label": "Python",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_45",
+      "data": {
+        "label": "Q-learning",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_46",
+      "data": {
+        "label": "QGIS",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_47",
+      "data": {
+        "label": "Química Sustentável",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_48",
+      "data": {
+        "label": "RF",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_49",
+      "data": {
+        "label": "RIAM",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 2
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_50",
+      "data": {
+        "label": "RT",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_51",
+      "data": {
+        "label": "Random Forest",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 3
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_52",
+      "data": {
+        "label": "Redes Neurais",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 2
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_53",
+      "data": {
+        "label": "Redes Neurais Artificiais",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_54",
+      "data": {
+        "label": "Redes Neurais Convolucionais",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_55",
+      "data": {
+        "label": "Representação Digital",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_56",
+      "data": {
+        "label": "SIG",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 3
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_57",
+      "data": {
+        "label": "SOM",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_58",
+      "data": {
+        "label": "SRS",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_59",
+      "data": {
+        "label": "SVM",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_60",
+      "data": {
+        "label": "SVR",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_61",
+      "data": {
+        "label": "Sensores Hiperespectrais",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_62",
+      "data": {
+        "label": "Sensoriamento Remoto",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_63",
+      "data": {
+        "label": "Simulação",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_64",
+      "data": {
+        "label": "Sistema de Informação Geográfica baseado em web",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_65",
+      "data": {
+        "label": "Sistema de Suporte à Decisão Multi-atributo",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_66",
+      "data": {
+        "label": "Soluções web personalizadas",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_67",
+      "data": {
+        "label": "Teoria de Escala da Ecologia da Paisagem",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_68",
+      "data": {
+        "label": "Transformer",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_69",
+      "data": {
+        "label": "Transformers",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_70",
+      "data": {
+        "label": "Unet",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_71",
+      "data": {
+        "label": "Unet++",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_72",
+      "data": {
+        "label": "Vector Autoregression",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_73",
+      "data": {
+        "label": "Widget de geoprocessamento online",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_74",
+      "data": {
+        "label": "Word Embeddings",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_75",
+      "data": {
+        "label": "XGB",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "tech_76",
+      "data": {
+        "label": "You Only Look Once",
+        "type": "technology",
+        "description": "",
+        "explanationWeb": "",
+        "articlesCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#3b82f6",
+        "color": "#ffffff",
+        "border": "2px solid #1e40af",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "artigo_29",
+      "data": {
+        "label": "Ferramentas Tecnológicas para Desenvolvi...",
+        "fullTitle": "Ferramentas Tecnológicas para Desenvolvimento Sustentável",
+        "type": "article",
+        "reference": "Omwoma et al., 2017",
+        "application": "Aceleração de agendas de desenvolvimento sustentável",
+        "context": "Minimização de impactos negativos em projetos",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_25",
+      "data": {
+        "label": "Sistema de Suporte à Decisão Espacial (S...",
+        "fullTitle": "Sistema de Suporte à Decisão Espacial (SDSS) com IA",
+        "type": "article",
+        "reference": "Irfan et al., 2017",
+        "application": "Tomada de decisões em problemas espaciais complexos",
+        "context": "Seleção de locais, avaliação de impacto e descoberta de conhecimento",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_29",
+      "data": {
+        "label": "Ferramentas Tecnológicas para Desenvolvi...",
+        "fullTitle": "Ferramentas Tecnológicas para Desenvolvimento Sustentável",
+        "type": "article",
+        "reference": "Omwoma et al., 2017",
+        "application": "Aceleração de agendas de desenvolvimento sustentável",
+        "context": "Minimização de impactos negativos em projetos",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_16",
+      "data": {
+        "label": "IA e Machine Learning para Poluição do S...",
+        "fullTitle": "IA e Machine Learning para Poluição do Solo",
+        "type": "article",
+        "reference": "Anifowose et al., 2024",
+        "application": "Previsão de impacto de poluição do solo",
+        "context": "Gestão ambiental em regiões com escassez de dados (Nigéria)",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_26",
+      "data": {
+        "label": "Environmental Sensitivity Mapping (ESM) ...",
+        "fullTitle": "Environmental Sensitivity Mapping (ESM) web tool",
+        "type": "article",
+        "reference": "González et al., 2018",
+        "application": "Avaliação Ambiental Estratégica (AAE)",
+        "context": "Identificação e caracterização de impactos potenciais",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_21",
+      "data": {
+        "label": "Otimização por Enxame de Partículas Mult...",
+        "fullTitle": "Otimização por Enxame de Partículas Multiobjativo (PSO)",
+        "type": "article",
+        "reference": "Wu et al., 2019",
+        "application": "Otimização de esquemas alternativos em planejamento hidrelétrico",
+        "context": "Redução de impactos socioeconômicos e aumento de geração de energia",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_20",
+      "data": {
+        "label": "Índice Ecológico de Sensoriamento Remoto...",
+        "fullTitle": "Índice Ecológico de Sensoriamento Remoto Otimizado (RO-RSEI)",
+        "type": "article",
+        "reference": "Jiang et al., 2021",
+        "application": "Monitoramento e avaliação da qualidade do ambiente ecológico",
+        "context": "Reflexão de mudanças ecológicas reais com fundamentação científica",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_32",
+      "data": {
+        "label": "Inteligência Artificial para Simplificaç...",
+        "fullTitle": "Inteligência Artificial para Simplificação de AIA",
+        "type": "article",
+        "reference": "Bond et al., 2024",
+        "application": "Simplificação de processos de AIA",
+        "context": "Tomada de decisão mais rápida e informada com validação centralizada",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_14",
+      "data": {
+        "label": "Ciência de Dados, Big Data e Machine Lea...",
+        "fullTitle": "Ciência de Dados, Big Data e Machine Learning",
+        "type": "article",
+        "reference": "Kim et al., 2024",
+        "application": "Otimização de processos de AIA e governança ambiental",
+        "context": "Sistema Digital Environmental Impact Assessment (DEIA) na Coreia",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_5",
+      "data": {
+        "label": "Análise de Dados de Mídias Sociais (Inst...",
+        "fullTitle": "Análise de Dados de Mídias Sociais (Instagram)",
+        "type": "article",
+        "reference": "Sherren et al., 2024",
+        "application": "Análise de percepções e valores públicos sobre projetos",
+        "context": "Participação pública em projetos de desenvolvimento (Canadá)",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_8",
+      "data": {
+        "label": "Aprendizado de Máquina Supervisionado",
+        "fullTitle": "Aprendizado de Máquina Supervisionado",
+        "type": "article",
+        "reference": "Oh et al., 2023",
+        "application": "Detecção de contaminação de água subterrânea por lixiviados",
+        "context": "Diagnóstico de contaminação em poços de monitoramento (Coreia do Sul)",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_13",
+      "data": {
+        "label": "Aprendizado de Máquina e Deep Learning (...",
+        "fullTitle": "Aprendizado de Máquina e Deep Learning (Poluição do Ar)",
+        "type": "article",
+        "reference": "Rahaman et al., 2025",
+        "application": "Rastreamento de degradação de vegetação e poluição do ar",
+        "context": "Gestão ambiental urbana com dados de sensoriamento remoto",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_4",
+      "data": {
+        "label": "PLN com Redes Neurais Profundas (DNNs)",
+        "fullTitle": "PLN com Redes Neurais Profundas (DNNs)",
+        "type": "article",
+        "reference": "Tsirmpas et al., 2024",
+        "application": "Análise automatizada de relatórios de impacto ambiental",
+        "context": "Automação de análise de RIAs, estudos técnicos e pareceres",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_31",
+      "data": {
+        "label": "Sensoriamento Remoto Aéreo com Drone, Hi...",
+        "fullTitle": "Sensoriamento Remoto Aéreo com Drone, Hiperspectral e LiDAR + IA",
+        "type": "article",
+        "reference": "Lassalle et al., 2023",
+        "application": "Avaliação detalhada de impactos em ecossistemas",
+        "context": "Monitoramento de larga escala com sensoriamento remoto avançado",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_28",
+      "data": {
+        "label": "Relatórios Digitais Interativos para AIA",
+        "fullTitle": "Relatórios Digitais Interativos para AIA",
+        "type": "article",
+        "reference": "Northmore et al., 2022",
+        "application": "Comunicação de resultados de AIA ao público não técnico",
+        "context": "Promoção de participação pública e transparência",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_2",
+      "data": {
+        "label": "Earthwork Volume Index (EVI) e Random Fo...",
+        "fullTitle": "Earthwork Volume Index (EVI) e Random Forest",
+        "type": "article",
+        "reference": "Heo et al., 2025",
+        "application": "Quantificação de alterações no terreno e suscetibilidade a deslizamentos",
+        "context": "Planejamento urbano e gestão de riscos de desastres em Busan, Coreia do Sul",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_22",
+      "data": {
+        "label": "Pós-processamento de Dados GIS com Pytho...",
+        "fullTitle": "Pós-processamento de Dados GIS com Python e QGIS",
+        "type": "article",
+        "reference": "Placidi et al., 2024",
+        "application": "Análise territorial e avaliação de alternativas de projeto",
+        "context": "Suporte à tomada de decisão com múltiplas variáveis ambientais",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_3",
+      "data": {
+        "label": "Ensemble Machine Learning (RF-ANN) e GIS",
+        "fullTitle": "Ensemble Machine Learning (RF-ANN) e GIS",
+        "type": "article",
+        "reference": "Ahmed et al., 2021",
+        "application": "Previsão e mapeamento de ruído de tráfego veicular",
+        "context": "Avaliação de impacto acústico em infraestrutura urbana (Malásia)",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_25",
+      "data": {
+        "label": "Sistema de Suporte à Decisão Espacial (S...",
+        "fullTitle": "Sistema de Suporte à Decisão Espacial (SDSS) com IA",
+        "type": "article",
+        "reference": "Irfan et al., 2017",
+        "application": "Tomada de decisões em problemas espaciais complexos",
+        "context": "Seleção de locais, avaliação de impacto e descoberta de conhecimento",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_22",
+      "data": {
+        "label": "Pós-processamento de Dados GIS com Pytho...",
+        "fullTitle": "Pós-processamento de Dados GIS com Python e QGIS",
+        "type": "article",
+        "reference": "Placidi et al., 2024",
+        "application": "Análise territorial e avaliação de alternativas de projeto",
+        "context": "Suporte à tomada de decisão com múltiplas variáveis ambientais",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_26",
+      "data": {
+        "label": "Environmental Sensitivity Mapping (ESM) ...",
+        "fullTitle": "Environmental Sensitivity Mapping (ESM) web tool",
+        "type": "article",
+        "reference": "González et al., 2018",
+        "application": "Avaliação Ambiental Estratégica (AAE)",
+        "context": "Identificação e caracterização de impactos potenciais",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_24",
+      "data": {
+        "label": "Digital Twin",
+        "fullTitle": "Digital Twin",
+        "type": "article",
+        "reference": "Durden, 2025",
+        "application": "Síntese de dados de monitoramento ambiental e cenários futuros",
+        "context": "Comunicação de descobertas aos tomadores de decisão",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_25",
+      "data": {
+        "label": "Sistema de Suporte à Decisão Espacial (S...",
+        "fullTitle": "Sistema de Suporte à Decisão Espacial (SDSS) com IA",
+        "type": "article",
+        "reference": "Irfan et al., 2017",
+        "application": "Tomada de decisões em problemas espaciais complexos",
+        "context": "Seleção de locais, avaliação de impacto e descoberta de conhecimento",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_32",
+      "data": {
+        "label": "Inteligência Artificial para Simplificaç...",
+        "fullTitle": "Inteligência Artificial para Simplificação de AIA",
+        "type": "article",
+        "reference": "Bond et al., 2024",
+        "application": "Simplificação de processos de AIA",
+        "context": "Tomada de decisão mais rápida e informada com validação centralizada",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_5",
+      "data": {
+        "label": "Análise de Dados de Mídias Sociais (Inst...",
+        "fullTitle": "Análise de Dados de Mídias Sociais (Instagram)",
+        "type": "article",
+        "reference": "Sherren et al., 2024",
+        "application": "Análise de percepções e valores públicos sobre projetos",
+        "context": "Participação pública em projetos de desenvolvimento (Canadá)",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_1",
+      "data": {
+        "label": "Multi-modal Stacked VAR-LSTM",
+        "fullTitle": "Multi-modal Stacked VAR-LSTM",
+        "type": "article",
+        "reference": "Ayasrah et al., 2024",
+        "application": "Previsão de pegada de carbono em projetos urbanos",
+        "context": "Planejamento urbano de baixo carbono em Da Nang, Vietnã",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_31",
+      "data": {
+        "label": "Sensoriamento Remoto Aéreo com Drone, Hi...",
+        "fullTitle": "Sensoriamento Remoto Aéreo com Drone, Hiperspectral e LiDAR + IA",
+        "type": "article",
+        "reference": "Lassalle et al., 2023",
+        "application": "Avaliação detalhada de impactos em ecossistemas",
+        "context": "Monitoramento de larga escala com sensoriamento remoto avançado",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_9",
+      "data": {
+        "label": "Machine Learning e Deep Learning",
+        "fullTitle": "Machine Learning e Deep Learning",
+        "type": "article",
+        "reference": "Rahaman et al., 2025",
+        "application": "Análise de poluição do ar e cobertura vegetal",
+        "context": "Planejamento urbano e gestão da poluição (Dhaka, Bangladesh)",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_10",
+      "data": {
+        "label": "YOLO e LSTM",
+        "fullTitle": "YOLO e LSTM",
+        "type": "article",
+        "reference": "Wang et al., 2024",
+        "application": "Detecção de navios e previsão de emissões de carbono",
+        "context": "Monitoramento ambiental marinho e neutralidade de carbono",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_15",
+      "data": {
+        "label": "Q-learning com Lógica Fuzzy e MOPSO",
+        "fullTitle": "Q-learning com Lógica Fuzzy e MOPSO",
+        "type": "article",
+        "reference": "Dinçer et al., 2025",
+        "application": "Tomada de decisão em projetos de energia renovável",
+        "context": "Priorização de impactos ambientais em investimentos sustentáveis",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_9",
+      "data": {
+        "label": "Machine Learning e Deep Learning",
+        "fullTitle": "Machine Learning e Deep Learning",
+        "type": "article",
+        "reference": "Rahaman et al., 2025",
+        "application": "Análise de poluição do ar e cobertura vegetal",
+        "context": "Planejamento urbano e gestão da poluição (Dhaka, Bangladesh)",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_25",
+      "data": {
+        "label": "Sistema de Suporte à Decisão Espacial (S...",
+        "fullTitle": "Sistema de Suporte à Decisão Espacial (SDSS) com IA",
+        "type": "article",
+        "reference": "Irfan et al., 2017",
+        "application": "Tomada de decisões em problemas espaciais complexos",
+        "context": "Seleção de locais, avaliação de impacto e descoberta de conhecimento",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_13",
+      "data": {
+        "label": "Aprendizado de Máquina e Deep Learning (...",
+        "fullTitle": "Aprendizado de Máquina e Deep Learning (Poluição do Ar)",
+        "type": "article",
+        "reference": "Rahaman et al., 2025",
+        "application": "Rastreamento de degradação de vegetação e poluição do ar",
+        "context": "Gestão ambiental urbana com dados de sensoriamento remoto",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_8",
+      "data": {
+        "label": "Aprendizado de Máquina Supervisionado",
+        "fullTitle": "Aprendizado de Máquina Supervisionado",
+        "type": "article",
+        "reference": "Oh et al., 2023",
+        "application": "Detecção de contaminação de água subterrânea por lixiviados",
+        "context": "Diagnóstico de contaminação em poços de monitoramento (Coreia do Sul)",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_14",
+      "data": {
+        "label": "Ciência de Dados, Big Data e Machine Lea...",
+        "fullTitle": "Ciência de Dados, Big Data e Machine Learning",
+        "type": "article",
+        "reference": "Kim et al., 2024",
+        "application": "Otimização de processos de AIA e governança ambiental",
+        "context": "Sistema Digital Environmental Impact Assessment (DEIA) na Coreia",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_11",
+      "data": {
+        "label": "Modelo Transformer e Mapas de Saliência",
+        "fullTitle": "Modelo Transformer e Mapas de Saliência",
+        "type": "article",
+        "reference": "Xu et al., 2024",
+        "application": "Avaliações ambientais com explicabilidade",
+        "context": "Identificação de indicadores ambientais mais influentes",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_19",
+      "data": {
+        "label": "Sensoriamento Remoto, Espectroscopia e M...",
+        "fullTitle": "Sensoriamento Remoto, Espectroscopia e Metabarcoding de DNA",
+        "type": "article",
+        "reference": "Ritter et al., 2017",
+        "application": "Identificação de ameaças ambientais e monitoramento de biodiversidade",
+        "context": "Análise de diversidade de espécies sem necessidade de espécimes",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_17",
+      "data": {
+        "label": "Avaliação de Impacto Ambiental Baseada e...",
+        "fullTitle": "Avaliação de Impacto Ambiental Baseada em Sistemas (SBEIA)",
+        "type": "article",
+        "reference": "Wilson et al., 2017",
+        "application": "Avaliação completa do ciclo de vida dos impactos",
+        "context": "Método que produz valores quantificáveis e reproduzíveis de impacto e risco",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_12",
+      "data": {
+        "label": "Redes Bayesianas",
+        "fullTitle": "Redes Bayesianas",
+        "type": "article",
+        "reference": "Moe et al., 2020",
+        "application": "Análise de risco e incerteza em AIA",
+        "context": "Modelagem de cenários complexos e relações de causa-efeito",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_17",
+      "data": {
+        "label": "Avaliação de Impacto Ambiental Baseada e...",
+        "fullTitle": "Avaliação de Impacto Ambiental Baseada em Sistemas (SBEIA)",
+        "type": "article",
+        "reference": "Wilson et al., 2017",
+        "application": "Avaliação completa do ciclo de vida dos impactos",
+        "context": "Método que produz valores quantificáveis e reproduzíveis de impacto e risco",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_19",
+      "data": {
+        "label": "Sensoriamento Remoto, Espectroscopia e M...",
+        "fullTitle": "Sensoriamento Remoto, Espectroscopia e Metabarcoding de DNA",
+        "type": "article",
+        "reference": "Ritter et al., 2017",
+        "application": "Identificação de ameaças ambientais e monitoramento de biodiversidade",
+        "context": "Análise de diversidade de espécies sem necessidade de espécimes",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_15",
+      "data": {
+        "label": "Q-learning com Lógica Fuzzy e MOPSO",
+        "fullTitle": "Q-learning com Lógica Fuzzy e MOPSO",
+        "type": "article",
+        "reference": "Dinçer et al., 2025",
+        "application": "Tomada de decisão em projetos de energia renovável",
+        "context": "Priorização de impactos ambientais em investimentos sustentáveis",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_6",
+      "data": {
+        "label": "PLN e Redes Neurais Artificiais (RNA)",
+        "fullTitle": "PLN e Redes Neurais Artificiais (RNA)",
+        "type": "article",
+        "reference": "Scott et al., 2020",
+        "application": "Análise de documentos de AIA e classificação de impactos",
+        "context": "Análise de EISs federais de 2013-2019 (Estados Unidos)",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_21",
+      "data": {
+        "label": "Otimização por Enxame de Partículas Mult...",
+        "fullTitle": "Otimização por Enxame de Partículas Multiobjativo (PSO)",
+        "type": "article",
+        "reference": "Wu et al., 2019",
+        "application": "Otimização de esquemas alternativos em planejamento hidrelétrico",
+        "context": "Redução de impactos socioeconômicos e aumento de geração de energia",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_4",
+      "data": {
+        "label": "PLN com Redes Neurais Profundas (DNNs)",
+        "fullTitle": "PLN com Redes Neurais Profundas (DNNs)",
+        "type": "article",
+        "reference": "Tsirmpas et al., 2024",
+        "application": "Análise automatizada de relatórios de impacto ambiental",
+        "context": "Automação de análise de RIAs, estudos técnicos e pareceres",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_30",
+      "data": {
+        "label": "Participação Pública no Licenciamento Am...",
+        "fullTitle": "Participação Pública no Licenciamento Ambiental",
+        "type": "article",
+        "reference": "Jiang et al., 2015",
+        "application": "Garantia de legitimidade e transparência em AIA",
+        "context": "Identificação e resolução de conflitos ambientais",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_22",
+      "data": {
+        "label": "Pós-processamento de Dados GIS com Pytho...",
+        "fullTitle": "Pós-processamento de Dados GIS com Python e QGIS",
+        "type": "article",
+        "reference": "Placidi et al., 2024",
+        "application": "Análise territorial e avaliação de alternativas de projeto",
+        "context": "Suporte à tomada de decisão com múltiplas variáveis ambientais",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_15",
+      "data": {
+        "label": "Q-learning com Lógica Fuzzy e MOPSO",
+        "fullTitle": "Q-learning com Lógica Fuzzy e MOPSO",
+        "type": "article",
+        "reference": "Dinçer et al., 2025",
+        "application": "Tomada de decisão em projetos de energia renovável",
+        "context": "Priorização de impactos ambientais em investimentos sustentáveis",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_22",
+      "data": {
+        "label": "Pós-processamento de Dados GIS com Pytho...",
+        "fullTitle": "Pós-processamento de Dados GIS com Python e QGIS",
+        "type": "article",
+        "reference": "Placidi et al., 2024",
+        "application": "Análise territorial e avaliação de alternativas de projeto",
+        "context": "Suporte à tomada de decisão com múltiplas variáveis ambientais",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_29",
+      "data": {
+        "label": "Ferramentas Tecnológicas para Desenvolvi...",
+        "fullTitle": "Ferramentas Tecnológicas para Desenvolvimento Sustentável",
+        "type": "article",
+        "reference": "Omwoma et al., 2017",
+        "application": "Aceleração de agendas de desenvolvimento sustentável",
+        "context": "Minimização de impactos negativos em projetos",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_9",
+      "data": {
+        "label": "Machine Learning e Deep Learning",
+        "fullTitle": "Machine Learning e Deep Learning",
+        "type": "article",
+        "reference": "Rahaman et al., 2025",
+        "application": "Análise de poluição do ar e cobertura vegetal",
+        "context": "Planejamento urbano e gestão da poluição (Dhaka, Bangladesh)",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_25",
+      "data": {
+        "label": "Sistema de Suporte à Decisão Espacial (S...",
+        "fullTitle": "Sistema de Suporte à Decisão Espacial (SDSS) com IA",
+        "type": "article",
+        "reference": "Irfan et al., 2017",
+        "application": "Tomada de decisões em problemas espaciais complexos",
+        "context": "Seleção de locais, avaliação de impacto e descoberta de conhecimento",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_29",
+      "data": {
+        "label": "Ferramentas Tecnológicas para Desenvolvi...",
+        "fullTitle": "Ferramentas Tecnológicas para Desenvolvimento Sustentável",
+        "type": "article",
+        "reference": "Omwoma et al., 2017",
+        "application": "Aceleração de agendas de desenvolvimento sustentável",
+        "context": "Minimização de impactos negativos em projetos",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_16",
+      "data": {
+        "label": "IA e Machine Learning para Poluição do S...",
+        "fullTitle": "IA e Machine Learning para Poluição do Solo",
+        "type": "article",
+        "reference": "Anifowose et al., 2024",
+        "application": "Previsão de impacto de poluição do solo",
+        "context": "Gestão ambiental em regiões com escassez de dados (Nigéria)",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_2",
+      "data": {
+        "label": "Earthwork Volume Index (EVI) e Random Fo...",
+        "fullTitle": "Earthwork Volume Index (EVI) e Random Forest",
+        "type": "article",
+        "reference": "Heo et al., 2025",
+        "application": "Quantificação de alterações no terreno e suscetibilidade a deslizamentos",
+        "context": "Planejamento urbano e gestão de riscos de desastres em Busan, Coreia do Sul",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_3",
+      "data": {
+        "label": "Ensemble Machine Learning (RF-ANN) e GIS",
+        "fullTitle": "Ensemble Machine Learning (RF-ANN) e GIS",
+        "type": "article",
+        "reference": "Ahmed et al., 2021",
+        "application": "Previsão e mapeamento de ruído de tráfego veicular",
+        "context": "Avaliação de impacto acústico em infraestrutura urbana (Malásia)",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_16",
+      "data": {
+        "label": "IA e Machine Learning para Poluição do S...",
+        "fullTitle": "IA e Machine Learning para Poluição do Solo",
+        "type": "article",
+        "reference": "Anifowose et al., 2024",
+        "application": "Previsão de impacto de poluição do solo",
+        "context": "Gestão ambiental em regiões com escassez de dados (Nigéria)",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_6",
+      "data": {
+        "label": "PLN e Redes Neurais Artificiais (RNA)",
+        "fullTitle": "PLN e Redes Neurais Artificiais (RNA)",
+        "type": "article",
+        "reference": "Scott et al., 2020",
+        "application": "Análise de documentos de AIA e classificação de impactos",
+        "context": "Análise de EISs federais de 2013-2019 (Estados Unidos)",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_31",
+      "data": {
+        "label": "Sensoriamento Remoto Aéreo com Drone, Hi...",
+        "fullTitle": "Sensoriamento Remoto Aéreo com Drone, Hiperspectral e LiDAR + IA",
+        "type": "article",
+        "reference": "Lassalle et al., 2023",
+        "application": "Avaliação detalhada de impactos em ecossistemas",
+        "context": "Monitoramento de larga escala com sensoriamento remoto avançado",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_3",
+      "data": {
+        "label": "Ensemble Machine Learning (RF-ANN) e GIS",
+        "fullTitle": "Ensemble Machine Learning (RF-ANN) e GIS",
+        "type": "article",
+        "reference": "Ahmed et al., 2021",
+        "application": "Previsão e mapeamento de ruído de tráfego veicular",
+        "context": "Avaliação de impacto acústico em infraestrutura urbana (Malásia)",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_7",
+      "data": {
+        "label": "AuxTransUNet - Framework Híbrido CNN + T...",
+        "fullTitle": "AuxTransUNet - Framework Híbrido CNN + Transformers",
+        "type": "article",
+        "reference": "Hong et al., 2025",
+        "application": "Segmentação de áreas de mineração a céu aberto",
+        "context": "Monitoramento ambiental em larga escala (Planalto Qinghai-Tibete)",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_24",
+      "data": {
+        "label": "Digital Twin",
+        "fullTitle": "Digital Twin",
+        "type": "article",
+        "reference": "Durden, 2025",
+        "application": "Síntese de dados de monitoramento ambiental e cenários futuros",
+        "context": "Comunicação de descobertas aos tomadores de decisão",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_21",
+      "data": {
+        "label": "Otimização por Enxame de Partículas Mult...",
+        "fullTitle": "Otimização por Enxame de Partículas Multiobjativo (PSO)",
+        "type": "article",
+        "reference": "Wu et al., 2019",
+        "application": "Otimização de esquemas alternativos em planejamento hidrelétrico",
+        "context": "Redução de impactos socioeconômicos e aumento de geração de energia",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_26",
+      "data": {
+        "label": "Environmental Sensitivity Mapping (ESM) ...",
+        "fullTitle": "Environmental Sensitivity Mapping (ESM) web tool",
+        "type": "article",
+        "reference": "González et al., 2018",
+        "application": "Avaliação Ambiental Estratégica (AAE)",
+        "context": "Identificação e caracterização de impactos potenciais",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_27",
+      "data": {
+        "label": "AIRO Webtool - ESM Widget",
+        "fullTitle": "AIRO Webtool - ESM Widget",
+        "type": "article",
+        "reference": "González Del Campo et al., 2017",
+        "application": "Definição espacial de características e terras sensíveis",
+        "context": "Base para discussões de planejamento setorial em AAE",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_25",
+      "data": {
+        "label": "Sistema de Suporte à Decisão Espacial (S...",
+        "fullTitle": "Sistema de Suporte à Decisão Espacial (SDSS) com IA",
+        "type": "article",
+        "reference": "Irfan et al., 2017",
+        "application": "Tomada de decisões em problemas espaciais complexos",
+        "context": "Seleção de locais, avaliação de impacto e descoberta de conhecimento",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_19",
+      "data": {
+        "label": "Sensoriamento Remoto, Espectroscopia e M...",
+        "fullTitle": "Sensoriamento Remoto, Espectroscopia e Metabarcoding de DNA",
+        "type": "article",
+        "reference": "Ritter et al., 2017",
+        "application": "Identificação de ameaças ambientais e monitoramento de biodiversidade",
+        "context": "Análise de diversidade de espécies sem necessidade de espécimes",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_9",
+      "data": {
+        "label": "Machine Learning e Deep Learning",
+        "fullTitle": "Machine Learning e Deep Learning",
+        "type": "article",
+        "reference": "Rahaman et al., 2025",
+        "application": "Análise de poluição do ar e cobertura vegetal",
+        "context": "Planejamento urbano e gestão da poluição (Dhaka, Bangladesh)",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_16",
+      "data": {
+        "label": "IA e Machine Learning para Poluição do S...",
+        "fullTitle": "IA e Machine Learning para Poluição do Solo",
+        "type": "article",
+        "reference": "Anifowose et al., 2024",
+        "application": "Previsão de impacto de poluição do solo",
+        "context": "Gestão ambiental em regiões com escassez de dados (Nigéria)",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_31",
+      "data": {
+        "label": "Sensoriamento Remoto Aéreo com Drone, Hi...",
+        "fullTitle": "Sensoriamento Remoto Aéreo com Drone, Hiperspectral e LiDAR + IA",
+        "type": "article",
+        "reference": "Lassalle et al., 2023",
+        "application": "Avaliação detalhada de impactos em ecossistemas",
+        "context": "Monitoramento de larga escala com sensoriamento remoto avançado",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_17",
+      "data": {
+        "label": "Avaliação de Impacto Ambiental Baseada e...",
+        "fullTitle": "Avaliação de Impacto Ambiental Baseada em Sistemas (SBEIA)",
+        "type": "article",
+        "reference": "Wilson et al., 2017",
+        "application": "Avaliação completa do ciclo de vida dos impactos",
+        "context": "Método que produz valores quantificáveis e reproduzíveis de impacto e risco",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_24",
+      "data": {
+        "label": "Digital Twin",
+        "fullTitle": "Digital Twin",
+        "type": "article",
+        "reference": "Durden, 2025",
+        "application": "Síntese de dados de monitoramento ambiental e cenários futuros",
+        "context": "Comunicação de descobertas aos tomadores de decisão",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_18",
+      "data": {
+        "label": "WebGIS e BES Screening Tool (BESST)",
+        "fullTitle": "WebGIS e BES Screening Tool (BESST)",
+        "type": "article",
+        "reference": "Pelucchi et al., 2020",
+        "application": "Identificação rápida de áreas sensíveis e valores de biodiversidade",
+        "context": "Suporte à aplicação da Hierarquia de Mitigação",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_23",
+      "data": {
+        "label": "MADM-Q (Multi-Attribute Decision Making ...",
+        "fullTitle": "MADM-Q (Multi-Attribute Decision Making - Quantitative)",
+        "type": "article",
+        "reference": "Li et al., 2023",
+        "application": "Avaliação quantitativa de impactos em descomissionamento offshore",
+        "context": "Módulos ECES, HADES, CIES para análise integrada",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_28",
+      "data": {
+        "label": "Relatórios Digitais Interativos para AIA",
+        "fullTitle": "Relatórios Digitais Interativos para AIA",
+        "type": "article",
+        "reference": "Northmore et al., 2022",
+        "application": "Comunicação de resultados de AIA ao público não técnico",
+        "context": "Promoção de participação pública e transparência",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_20",
+      "data": {
+        "label": "Índice Ecológico de Sensoriamento Remoto...",
+        "fullTitle": "Índice Ecológico de Sensoriamento Remoto Otimizado (RO-RSEI)",
+        "type": "article",
+        "reference": "Jiang et al., 2021",
+        "application": "Monitoramento e avaliação da qualidade do ambiente ecológico",
+        "context": "Reflexão de mudanças ecológicas reais com fundamentação científica",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_11",
+      "data": {
+        "label": "Modelo Transformer e Mapas de Saliência",
+        "fullTitle": "Modelo Transformer e Mapas de Saliência",
+        "type": "article",
+        "reference": "Xu et al., 2024",
+        "application": "Avaliações ambientais com explicabilidade",
+        "context": "Identificação de indicadores ambientais mais influentes",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_7",
+      "data": {
+        "label": "AuxTransUNet - Framework Híbrido CNN + T...",
+        "fullTitle": "AuxTransUNet - Framework Híbrido CNN + Transformers",
+        "type": "article",
+        "reference": "Hong et al., 2025",
+        "application": "Segmentação de áreas de mineração a céu aberto",
+        "context": "Monitoramento ambiental em larga escala (Planalto Qinghai-Tibete)",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_9",
+      "data": {
+        "label": "Machine Learning e Deep Learning",
+        "fullTitle": "Machine Learning e Deep Learning",
+        "type": "article",
+        "reference": "Rahaman et al., 2025",
+        "application": "Análise de poluição do ar e cobertura vegetal",
+        "context": "Planejamento urbano e gestão da poluição (Dhaka, Bangladesh)",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_9",
+      "data": {
+        "label": "Machine Learning e Deep Learning",
+        "fullTitle": "Machine Learning e Deep Learning",
+        "type": "article",
+        "reference": "Rahaman et al., 2025",
+        "application": "Análise de poluição do ar e cobertura vegetal",
+        "context": "Planejamento urbano e gestão da poluição (Dhaka, Bangladesh)",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_1",
+      "data": {
+        "label": "Multi-modal Stacked VAR-LSTM",
+        "fullTitle": "Multi-modal Stacked VAR-LSTM",
+        "type": "article",
+        "reference": "Ayasrah et al., 2024",
+        "application": "Previsão de pegada de carbono em projetos urbanos",
+        "context": "Planejamento urbano de baixo carbono em Da Nang, Vietnã",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_27",
+      "data": {
+        "label": "AIRO Webtool - ESM Widget",
+        "fullTitle": "AIRO Webtool - ESM Widget",
+        "type": "article",
+        "reference": "González Del Campo et al., 2017",
+        "application": "Definição espacial de características e terras sensíveis",
+        "context": "Base para discussões de planejamento setorial em AAE",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_6",
+      "data": {
+        "label": "PLN e Redes Neurais Artificiais (RNA)",
+        "fullTitle": "PLN e Redes Neurais Artificiais (RNA)",
+        "type": "article",
+        "reference": "Scott et al., 2020",
+        "application": "Análise de documentos de AIA e classificação de impactos",
+        "context": "Análise de EISs federais de 2013-2019 (Estados Unidos)",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_9",
+      "data": {
+        "label": "Machine Learning e Deep Learning",
+        "fullTitle": "Machine Learning e Deep Learning",
+        "type": "article",
+        "reference": "Rahaman et al., 2025",
+        "application": "Análise de poluição do ar e cobertura vegetal",
+        "context": "Planejamento urbano e gestão da poluição (Dhaka, Bangladesh)",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "artigo_10",
+      "data": {
+        "label": "YOLO e LSTM",
+        "fullTitle": "YOLO e LSTM",
+        "type": "article",
+        "reference": "Wang et al., 2024",
+        "application": "Detecção de navios e previsão de emissões de carbono",
+        "context": "Monitoramento ambiental marinho e neutralidade de carbono",
+        "description": "",
+        "explanationWeb": "",
+        "areasCount": 1
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#10b981",
+        "color": "#ffffff",
+        "border": "2px solid #047857",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "11px",
+        "fontWeight": "bold",
+        "maxWidth": "150px",
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "area_análise_preditiva",
+      "data": {
+        "label": "Análise Preditiva",
+        "type": "area",
+        "description": "",
+        "explanationWeb": ""
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#f59e0b",
+        "color": "#ffffff",
+        "border": "2px solid #d97706",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "area_coleta_de_dados",
+      "data": {
+        "label": "Coleta de Dados",
+        "type": "area",
+        "description": "",
+        "explanationWeb": ""
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#f59e0b",
+        "color": "#ffffff",
+        "border": "2px solid #d97706",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "area_gestão_de_dados",
+      "data": {
+        "label": "Gestão de Dados",
+        "type": "area",
+        "description": "",
+        "explanationWeb": ""
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#f59e0b",
+        "color": "#ffffff",
+        "border": "2px solid #d97706",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "area_interpretação_de_dados",
+      "data": {
+        "label": "Interpretação de Dados",
+        "type": "area",
+        "description": "",
+        "explanationWeb": ""
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#f59e0b",
+        "color": "#ffffff",
+        "border": "2px solid #d97706",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "area_participação_pública",
+      "data": {
+        "label": "Participação Pública",
+        "type": "area",
+        "description": "",
+        "explanationWeb": ""
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "type": "default",
+      "style": {
+        "background": "#f59e0b",
+        "color": "#ffffff",
+        "border": "2px solid #d97706",
+        "borderRadius": "8px",
+        "padding": "10px",
+        "fontSize": "12px",
+        "fontWeight": "bold"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_tech_1_to_artigo_29",
+      "source": "tech_1",
+      "target": "artigo_29",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_2_to_artigo_25",
+      "source": "tech_2",
+      "target": "artigo_25",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_3_to_artigo_29",
+      "source": "tech_3",
+      "target": "artigo_29",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_4_to_artigo_16",
+      "source": "tech_4",
+      "target": "artigo_16",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_5_to_artigo_26",
+      "source": "tech_5",
+      "target": "artigo_26",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_6_to_artigo_21",
+      "source": "tech_6",
+      "target": "artigo_21",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_7_to_artigo_20",
+      "source": "tech_7",
+      "target": "artigo_20",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_8_to_artigo_32",
+      "source": "tech_8",
+      "target": "artigo_32",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_9_to_artigo_14",
+      "source": "tech_9",
+      "target": "artigo_14",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_10_to_artigo_5",
+      "source": "tech_10",
+      "target": "artigo_5",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_11_to_artigo_8",
+      "source": "tech_11",
+      "target": "artigo_8",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_12_to_artigo_13",
+      "source": "tech_12",
+      "target": "artigo_13",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_13_to_artigo_4",
+      "source": "tech_13",
+      "target": "artigo_4",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_14_to_artigo_31",
+      "source": "tech_14",
+      "target": "artigo_31",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_15_to_artigo_28",
+      "source": "tech_15",
+      "target": "artigo_28",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_16_to_artigo_2",
+      "source": "tech_16",
+      "target": "artigo_2",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_17_to_artigo_22",
+      "source": "tech_17",
+      "target": "artigo_22",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_18_to_artigo_3",
+      "source": "tech_18",
+      "target": "artigo_3",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_19_to_artigo_25",
+      "source": "tech_19",
+      "target": "artigo_25",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_20_to_artigo_22",
+      "source": "tech_20",
+      "target": "artigo_22",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_21_to_artigo_26",
+      "source": "tech_21",
+      "target": "artigo_26",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_22_to_artigo_24",
+      "source": "tech_22",
+      "target": "artigo_24",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_22_to_artigo_25",
+      "source": "tech_22",
+      "target": "artigo_25",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_22_to_artigo_32",
+      "source": "tech_22",
+      "target": "artigo_32",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_23_to_artigo_5",
+      "source": "tech_23",
+      "target": "artigo_5",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_24_to_artigo_1",
+      "source": "tech_24",
+      "target": "artigo_1",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_25_to_artigo_31",
+      "source": "tech_25",
+      "target": "artigo_31",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_26_to_artigo_9",
+      "source": "tech_26",
+      "target": "artigo_9",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_27_to_artigo_10",
+      "source": "tech_27",
+      "target": "artigo_10",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_28_to_artigo_15",
+      "source": "tech_28",
+      "target": "artigo_15",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_29_to_artigo_9",
+      "source": "tech_29",
+      "target": "artigo_9",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_30_to_artigo_25",
+      "source": "tech_30",
+      "target": "artigo_25",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_31_to_artigo_13",
+      "source": "tech_31",
+      "target": "artigo_13",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_32_to_artigo_8",
+      "source": "tech_32",
+      "target": "artigo_8",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_32_to_artigo_14",
+      "source": "tech_32",
+      "target": "artigo_14",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_33_to_artigo_11",
+      "source": "tech_33",
+      "target": "artigo_11",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_34_to_artigo_19",
+      "source": "tech_34",
+      "target": "artigo_19",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_35_to_artigo_17",
+      "source": "tech_35",
+      "target": "artigo_17",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_36_to_artigo_12",
+      "source": "tech_36",
+      "target": "artigo_12",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_37_to_artigo_17",
+      "source": "tech_37",
+      "target": "artigo_17",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_38_to_artigo_19",
+      "source": "tech_38",
+      "target": "artigo_19",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_39_to_artigo_15",
+      "source": "tech_39",
+      "target": "artigo_15",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_40_to_artigo_6",
+      "source": "tech_40",
+      "target": "artigo_6",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_41_to_artigo_21",
+      "source": "tech_41",
+      "target": "artigo_21",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_42_to_artigo_4",
+      "source": "tech_42",
+      "target": "artigo_4",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_43_to_artigo_30",
+      "source": "tech_43",
+      "target": "artigo_30",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_44_to_artigo_22",
+      "source": "tech_44",
+      "target": "artigo_22",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_45_to_artigo_15",
+      "source": "tech_45",
+      "target": "artigo_15",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_46_to_artigo_22",
+      "source": "tech_46",
+      "target": "artigo_22",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_47_to_artigo_29",
+      "source": "tech_47",
+      "target": "artigo_29",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_48_to_artigo_9",
+      "source": "tech_48",
+      "target": "artigo_9",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_49_to_artigo_25",
+      "source": "tech_49",
+      "target": "artigo_25",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_49_to_artigo_29",
+      "source": "tech_49",
+      "target": "artigo_29",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_50_to_artigo_16",
+      "source": "tech_50",
+      "target": "artigo_16",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_51_to_artigo_2",
+      "source": "tech_51",
+      "target": "artigo_2",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_51_to_artigo_3",
+      "source": "tech_51",
+      "target": "artigo_3",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_51_to_artigo_16",
+      "source": "tech_51",
+      "target": "artigo_16",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_52_to_artigo_6",
+      "source": "tech_52",
+      "target": "artigo_6",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_52_to_artigo_31",
+      "source": "tech_52",
+      "target": "artigo_31",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_53_to_artigo_3",
+      "source": "tech_53",
+      "target": "artigo_3",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_54_to_artigo_7",
+      "source": "tech_54",
+      "target": "artigo_7",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_55_to_artigo_24",
+      "source": "tech_55",
+      "target": "artigo_24",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_56_to_artigo_21",
+      "source": "tech_56",
+      "target": "artigo_21",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_56_to_artigo_26",
+      "source": "tech_56",
+      "target": "artigo_26",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_56_to_artigo_27",
+      "source": "tech_56",
+      "target": "artigo_27",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_57_to_artigo_25",
+      "source": "tech_57",
+      "target": "artigo_25",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_58_to_artigo_19",
+      "source": "tech_58",
+      "target": "artigo_19",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_59_to_artigo_9",
+      "source": "tech_59",
+      "target": "artigo_9",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_60_to_artigo_16",
+      "source": "tech_60",
+      "target": "artigo_16",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_61_to_artigo_31",
+      "source": "tech_61",
+      "target": "artigo_31",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_62_to_artigo_17",
+      "source": "tech_62",
+      "target": "artigo_17",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_63_to_artigo_24",
+      "source": "tech_63",
+      "target": "artigo_24",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_64_to_artigo_18",
+      "source": "tech_64",
+      "target": "artigo_18",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_65_to_artigo_23",
+      "source": "tech_65",
+      "target": "artigo_23",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_66_to_artigo_28",
+      "source": "tech_66",
+      "target": "artigo_28",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_67_to_artigo_20",
+      "source": "tech_67",
+      "target": "artigo_20",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_68_to_artigo_11",
+      "source": "tech_68",
+      "target": "artigo_11",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_69_to_artigo_7",
+      "source": "tech_69",
+      "target": "artigo_7",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_70_to_artigo_9",
+      "source": "tech_70",
+      "target": "artigo_9",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_71_to_artigo_9",
+      "source": "tech_71",
+      "target": "artigo_9",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_72_to_artigo_1",
+      "source": "tech_72",
+      "target": "artigo_1",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_73_to_artigo_27",
+      "source": "tech_73",
+      "target": "artigo_27",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_74_to_artigo_6",
+      "source": "tech_74",
+      "target": "artigo_6",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_75_to_artigo_9",
+      "source": "tech_75",
+      "target": "artigo_9",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_tech_76_to_artigo_10",
+      "source": "tech_76",
+      "target": "artigo_10",
+      "animated": false,
+      "style": {
+        "stroke": "#3b82f6",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_29_to_area_análise_preditiva",
+      "source": "artigo_29",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_25_to_area_gestão_de_dados",
+      "source": "artigo_25",
+      "target": "area_gestão_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_29_to_area_análise_preditiva",
+      "source": "artigo_29",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_16_to_area_análise_preditiva",
+      "source": "artigo_16",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_26_to_area_gestão_de_dados",
+      "source": "artigo_26",
+      "target": "area_gestão_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_21_to_area_análise_preditiva",
+      "source": "artigo_21",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_20_to_area_análise_preditiva",
+      "source": "artigo_20",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_32_to_area_gestão_de_dados",
+      "source": "artigo_32",
+      "target": "area_gestão_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_14_to_area_gestão_de_dados",
+      "source": "artigo_14",
+      "target": "area_gestão_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_5_to_area_participação_pública",
+      "source": "artigo_5",
+      "target": "area_participação_pública",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_8_to_area_análise_preditiva",
+      "source": "artigo_8",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_13_to_area_análise_preditiva",
+      "source": "artigo_13",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_4_to_area_interpretação_de_dados",
+      "source": "artigo_4",
+      "target": "area_interpretação_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_31_to_area_coleta_de_dados",
+      "source": "artigo_31",
+      "target": "area_coleta_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_28_to_area_participação_pública",
+      "source": "artigo_28",
+      "target": "area_participação_pública",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_2_to_area_análise_preditiva",
+      "source": "artigo_2",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_22_to_area_gestão_de_dados",
+      "source": "artigo_22",
+      "target": "area_gestão_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_3_to_area_análise_preditiva",
+      "source": "artigo_3",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_25_to_area_gestão_de_dados",
+      "source": "artigo_25",
+      "target": "area_gestão_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_22_to_area_gestão_de_dados",
+      "source": "artigo_22",
+      "target": "area_gestão_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_26_to_area_gestão_de_dados",
+      "source": "artigo_26",
+      "target": "area_gestão_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_24_to_area_análise_preditiva",
+      "source": "artigo_24",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_25_to_area_gestão_de_dados",
+      "source": "artigo_25",
+      "target": "area_gestão_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_32_to_area_gestão_de_dados",
+      "source": "artigo_32",
+      "target": "area_gestão_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_5_to_area_participação_pública",
+      "source": "artigo_5",
+      "target": "area_participação_pública",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_1_to_area_análise_preditiva",
+      "source": "artigo_1",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_31_to_area_coleta_de_dados",
+      "source": "artigo_31",
+      "target": "area_coleta_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_9_to_area_análise_preditiva",
+      "source": "artigo_9",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_10_to_area_análise_preditiva",
+      "source": "artigo_10",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_15_to_area_análise_preditiva",
+      "source": "artigo_15",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_9_to_area_análise_preditiva",
+      "source": "artigo_9",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_25_to_area_gestão_de_dados",
+      "source": "artigo_25",
+      "target": "area_gestão_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_13_to_area_análise_preditiva",
+      "source": "artigo_13",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_8_to_area_análise_preditiva",
+      "source": "artigo_8",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_14_to_area_gestão_de_dados",
+      "source": "artigo_14",
+      "target": "area_gestão_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_11_to_area_interpretação_de_dados",
+      "source": "artigo_11",
+      "target": "area_interpretação_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_19_to_area_coleta_de_dados",
+      "source": "artigo_19",
+      "target": "area_coleta_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_17_to_area_coleta_de_dados",
+      "source": "artigo_17",
+      "target": "area_coleta_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_12_to_area_análise_preditiva",
+      "source": "artigo_12",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_17_to_area_coleta_de_dados",
+      "source": "artigo_17",
+      "target": "area_coleta_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_19_to_area_coleta_de_dados",
+      "source": "artigo_19",
+      "target": "area_coleta_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_15_to_area_análise_preditiva",
+      "source": "artigo_15",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_6_to_area_interpretação_de_dados",
+      "source": "artigo_6",
+      "target": "area_interpretação_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_21_to_area_análise_preditiva",
+      "source": "artigo_21",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_4_to_area_interpretação_de_dados",
+      "source": "artigo_4",
+      "target": "area_interpretação_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_30_to_area_participação_pública",
+      "source": "artigo_30",
+      "target": "area_participação_pública",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_22_to_area_gestão_de_dados",
+      "source": "artigo_22",
+      "target": "area_gestão_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_15_to_area_análise_preditiva",
+      "source": "artigo_15",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_22_to_area_gestão_de_dados",
+      "source": "artigo_22",
+      "target": "area_gestão_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_29_to_area_análise_preditiva",
+      "source": "artigo_29",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_9_to_area_análise_preditiva",
+      "source": "artigo_9",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_25_to_area_gestão_de_dados",
+      "source": "artigo_25",
+      "target": "area_gestão_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_29_to_area_análise_preditiva",
+      "source": "artigo_29",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_16_to_area_análise_preditiva",
+      "source": "artigo_16",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_2_to_area_análise_preditiva",
+      "source": "artigo_2",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_3_to_area_análise_preditiva",
+      "source": "artigo_3",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_16_to_area_análise_preditiva",
+      "source": "artigo_16",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_6_to_area_interpretação_de_dados",
+      "source": "artigo_6",
+      "target": "area_interpretação_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_31_to_area_coleta_de_dados",
+      "source": "artigo_31",
+      "target": "area_coleta_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_3_to_area_análise_preditiva",
+      "source": "artigo_3",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_7_to_area_coleta_de_dados",
+      "source": "artigo_7",
+      "target": "area_coleta_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_24_to_area_análise_preditiva",
+      "source": "artigo_24",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_21_to_area_análise_preditiva",
+      "source": "artigo_21",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_26_to_area_gestão_de_dados",
+      "source": "artigo_26",
+      "target": "area_gestão_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_27_to_area_gestão_de_dados",
+      "source": "artigo_27",
+      "target": "area_gestão_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_25_to_area_gestão_de_dados",
+      "source": "artigo_25",
+      "target": "area_gestão_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_19_to_area_coleta_de_dados",
+      "source": "artigo_19",
+      "target": "area_coleta_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_9_to_area_análise_preditiva",
+      "source": "artigo_9",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_16_to_area_análise_preditiva",
+      "source": "artigo_16",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_31_to_area_coleta_de_dados",
+      "source": "artigo_31",
+      "target": "area_coleta_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_17_to_area_coleta_de_dados",
+      "source": "artigo_17",
+      "target": "area_coleta_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_24_to_area_análise_preditiva",
+      "source": "artigo_24",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_18_to_area_gestão_de_dados",
+      "source": "artigo_18",
+      "target": "area_gestão_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_23_to_area_análise_preditiva",
+      "source": "artigo_23",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_28_to_area_participação_pública",
+      "source": "artigo_28",
+      "target": "area_participação_pública",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_20_to_area_análise_preditiva",
+      "source": "artigo_20",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_11_to_area_interpretação_de_dados",
+      "source": "artigo_11",
+      "target": "area_interpretação_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_7_to_area_coleta_de_dados",
+      "source": "artigo_7",
+      "target": "area_coleta_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_9_to_area_análise_preditiva",
+      "source": "artigo_9",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_9_to_area_análise_preditiva",
+      "source": "artigo_9",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_1_to_area_análise_preditiva",
+      "source": "artigo_1",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_27_to_area_gestão_de_dados",
+      "source": "artigo_27",
+      "target": "area_gestão_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_6_to_area_interpretação_de_dados",
+      "source": "artigo_6",
+      "target": "area_interpretação_de_dados",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_9_to_area_análise_preditiva",
+      "source": "artigo_9",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "edge_artigo_10_to_area_análise_preditiva",
+      "source": "artigo_10",
+      "target": "area_análise_preditiva",
+      "animated": false,
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 2
+      }
+    }
+  ]
+}
