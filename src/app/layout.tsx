@@ -42,27 +42,25 @@ export default function RootLayout({
       className={`${fraunces.variable} ${dmSans.variable} ${jetbrains.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col bg-[#f4f1e8] text-[#0a2a1f] font-sans selection:bg-[#ffd400] selection:text-[#003a2a]">
-        <header className="border-b-2 border-[#0a2a1f] bg-[#f4f1e8]">
-          <div className="mx-auto flex max-w-7xl flex-col gap-3 px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
-            <Link href="/" className="group flex items-baseline gap-2">
-              <span className="font-display text-2xl font-semibold italic tracking-tight">
+        <header className="sticky top-0 z-50 border-b border-petro-green-deep/15 bg-petro-cream/90 backdrop-blur-sm">
+          <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-8 text-petro-green-deep">
+            <Link href="/" className="flex items-baseline gap-2">
+              <span className="font-display text-lg font-medium italic tracking-tight">
                 Plataforma
               </span>
-              <span className="rounded-sm bg-[#008545] px-2 py-0.5 font-mono text-xs font-bold uppercase tracking-widest text-[#ffd400]">
+              <span className="font-mono text-[10px] font-medium uppercase tracking-[0.2em] text-petro-green-deep/60">
                 AIA
               </span>
             </Link>
-            <nav className="flex gap-1 text-sm font-medium">
+
+            <nav aria-label="Principal" className="flex items-center gap-10 font-mono text-[12px] font-bold uppercase tracking-[0.16em]">
               {navLinks.map((l) => (
                 <Link
                   key={l.href}
                   href={l.href}
-                  className="group flex items-center gap-1.5 rounded-sm border border-transparent px-3 py-1.5 transition hover:border-[#0a2a1f] hover:bg-[#ffd400]"
+                  className="nav-item relative py-1 text-petro-green-deep transition-colors duration-300"
                 >
-                  <span className="font-mono text-[10px] text-[#008545] group-hover:text-[#0a2a1f]">
-                    /{l.code}
-                  </span>
-                  <span>{l.label}</span>
+                  {l.label}
                 </Link>
               ))}
             </nav>
