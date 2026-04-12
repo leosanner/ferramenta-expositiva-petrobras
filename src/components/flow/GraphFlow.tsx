@@ -1,13 +1,15 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import {
   Background,
   Controls,
   MiniMap,
   ReactFlow,
+  ReactFlowProvider,
   useEdgesState,
   useNodesState,
+  useReactFlow,
   type Edge,
   type Node,
 } from "@xyflow/react";
@@ -15,6 +17,7 @@ import "@xyflow/react/dist/style.css";
 
 import rawData from "../../../data/reactflow_data.json";
 import { layoutByType, NODE_PIXEL_WIDTH } from "./dagreLayout";
+import NodeDetailCard from "./NodeDetailCard";
 
 type RawNode = (typeof rawData.nodes)[number];
 type RawEdge = (typeof rawData.edges)[number];
@@ -56,6 +59,7 @@ function styleNode(node: RawNode): Node {
       fontWeight: 600,
       width: NODE_PIXEL_WIDTH,
       textAlign: "center",
+      cursor: "pointer",
     },
   } as Node;
 }
@@ -86,14 +90,105 @@ const { initialNodes, initialEdges } = (() => {
   return { initialNodes: laid.nodes, initialEdges: laid.edges };
 })();
 
-export default function GraphFlow() {
-
+function GraphFlowInner({
+  isFullscreen,
+  selectedNode,
+  onNodeClick,
+  onCloseCard,
+}: {
+  isFullscreen: boolean;
+  selectedNode: Node | null;
+  onNodeClick: (event: React.MouseEvent, node: Node) => void;
+  onCloseCard: () => void;
+}) {
   const [nodes, , onNodesChange] = useNodesState(initialNodes);
   const [edges, , onEdgesChange] = useEdgesState(initialEdges);
+  const { fitView } = useReactFlow();
+
+  useEffect(() => {
+    const timer = setTimeout(() => fitView({ padding: 0.08 }), 50);
+    return () => clearTimeout(timer);
+  }, [isFullscreen, fitView]);
+
+  return (
+    <>
+      <ReactFlow
+        nodes={nodes}
+        edges={edges}
+        onNodesChange={onNodesChange}
+        onEdgesChange={onEdgesChange}
+        onNodeClick={onNodeClick}
+        onPaneClick={onCloseCard}
+        fitView
+        fitViewOptions={{ padding: 0.08 }}
+        proOptions={{ hideAttribution: true }}
+        minZoom={0.15}
+        maxZoom={2.5}
+        nodesDraggable
+        panOnScroll
+        defaultEdgeOptions={{ type: "smoothstep" }}
+      >
+        <Background color="#0a2a1f" gap={24} size={1} />
+        <Controls showInteractive={false} />
+        <MiniMap
+          pannable
+          zoomable
+          nodeColor={(n) => {
+            const t =
+              (n.data as { type?: string } | undefined)?.type ?? "technology";
+            return PALETTE[t as keyof typeof PALETTE]?.background ?? "#008545";
+          }}
+          maskColor="rgba(10, 42, 31, 0.1)"
+        />
+      </ReactFlow>
+      {selectedNode && (
+        <NodeDetailCard node={selectedNode} onClose={onCloseCard} />
+      )}
+    </>
+  );
+}
+
+export default function GraphFlow() {
   const [mounted, setMounted] = useState(false);
+  const [isFullscreen, setIsFullscreen] = useState(false);
+  const [selectedNode, setSelectedNode] = useState<Node | null>(null);
+  const containerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     setMounted(true);
+  }, []);
+
+  // Escape to close fullscreen
+  useEffect(() => {
+    if (!isFullscreen) return;
+    const handler = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setIsFullscreen(false);
+    };
+    window.addEventListener("keydown", handler);
+    return () => window.removeEventListener("keydown", handler);
+  }, [isFullscreen]);
+
+  // Lock body scroll in fullscreen
+  useEffect(() => {
+    if (isFullscreen) {
+      document.body.style.overflow = "hidden";
+    } else {
+      document.body.style.overflow = "";
+    }
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [isFullscreen]);
+
+  const handleNodeClick = useCallback(
+    (_event: React.MouseEvent, node: Node) => {
+      setSelectedNode(node);
+    },
+    [],
+  );
+
+  const handleCloseCard = useCallback(() => {
+    setSelectedNode(null);
   }, []);
 
   if (!mounted) {
@@ -105,31 +200,34 @@ export default function GraphFlow() {
   }
 
   return (
-    <ReactFlow
-      nodes={nodes}
-      edges={edges}
-      onNodesChange={onNodesChange}
-      onEdgesChange={onEdgesChange}
-      fitView
-      fitViewOptions={{ padding: 0.15 }}
-      proOptions={{ hideAttribution: true }}
-      minZoom={0.15}
-      maxZoom={2.5}
-      nodesDraggable
-      panOnScroll
-      defaultEdgeOptions={{ type: "smoothstep" }}
+    <div
+      ref={containerRef}
+      className={
+        isFullscreen
+          ? "fixed inset-0 z-50 bg-[#f4f1e8]"
+          : "relative h-full w-full"
+      }
     >
-      <Background color="#0a2a1f" gap={24} size={1} />
-      <Controls showInteractive={false} />
-      <MiniMap
-        pannable
-        zoomable
-        nodeColor={(n) => {
-          const t = (n.data as { type?: string } | undefined)?.type ?? "technology";
-          return PALETTE[t as keyof typeof PALETTE]?.background ?? "#008545";
+      {/* Fullscreen toggle */}
+      <button
+        type="button"
+        onClick={() => {
+          setIsFullscreen((v) => !v);
+          setSelectedNode(null);
         }}
-        maskColor="rgba(10, 42, 31, 0.1)"
-      />
-    </ReactFlow>
+        className="absolute left-4 top-4 z-10 rounded-sm border-2 border-[#0a2a1f] bg-[#ffd400] px-3 py-2 font-mono text-[11px] uppercase tracking-widest text-[#0a2a1f] shadow-[4px_4px_0_0_#0a2a1f] transition hover:-translate-y-0.5 hover:shadow-[6px_6px_0_0_#0a2a1f]"
+      >
+        {isFullscreen ? "Fechar" : "Expandir"}
+      </button>
+
+      <ReactFlowProvider>
+        <GraphFlowInner
+          isFullscreen={isFullscreen}
+          selectedNode={selectedNode}
+          onNodeClick={handleNodeClick}
+          onCloseCard={handleCloseCard}
+        />
+      </ReactFlowProvider>
+    </div>
   );
 }

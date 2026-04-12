@@ -1,9 +1,9 @@
 import type { Edge, Node } from "@xyflow/react";
 
-const NODE_WIDTH = 200;
-const COL_GAP = 520;
+const NODE_WIDTH = 180;
+const COL_GAP = 440;
 const CANVAS_HEIGHT = 2400;
-const MIN_ROW_STEP = 56;
+const MIN_ROW_STEP = 48;
 
 type NodeType = "technology" | "article" | "area";
 
